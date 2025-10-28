@@ -1,0 +1,12 @@
+# Ignore all compiled Java class files
+*.class
+
+# Keep the main compiled class in the repository (assumption: main class file name)
+!ToDoApP.class
+
+# Optional: ignore IDE/project files
+.classpath
+.project
+.settings/
+/.idea/
+*.iml
